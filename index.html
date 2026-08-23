@@ -442,21 +442,27 @@
     <div class="section-header"><h2>Recent projects</h2></div>
     <ul class="project-list">
       <li>
-        <div class="project-entry__title">CodeMind AI</div>
-        <div class="project-entry__stack">Flask · Gemini API · SSE · Python · Render</div>
-        <div class="project-entry__desc">A real-time streaming AI chatbot. Uses Server-Sent Events to stream Gemini API tokens to the browser as they're generated — no polling. Clean chat UI, deployed live on Render.</div>
+        <div class="project-entry__title">Websocket-based-ChatApp</div>
+        <div class="project-entry__stack">Node.js · Express · React (Vite) · WebSockets · JWT · MongoDB</div>
+        <div class="project-entry__desc">A real-time chat application with instant bi-directional messaging via WebSockets. JWT-based authentication with secure HTTP-only cookie sessions, backed by a Node.js/Express server and a React + Vite frontend. Environment-based config for seamless local/production switching, deployment-ready for Render.</div>
         <div class="project-entry__links">
-          <a href="https://github.com/Dineshv0311/codemind-ai" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://codemind-ai.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Dineshv0311/Websocket-based-ChatApp" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </li>
       <li>
-        <div class="project-entry__title">TaskMind AI</div>
-        <div class="project-entry__stack">Node.js · Express · Supabase · Google OAuth · JWT · Gemini API</div>
-        <div class="project-entry__desc">AI-enriched task manager with Google OAuth sign-in and Supabase Row-Level Security. AI layer auto-suggests task priority, tags, and due dates. REST API backend, deployed on Render.</div>
+        <div class="project-entry__title">Metis Agentic OS</div>
+        <div class="project-entry__stack">Kotlin · Jetpack Compose · FastAPI · Groq API · Pydantic · Retrofit</div>
+        <div class="project-entry__desc">A hyper-personalized conversational OS and health copilot. Native Jetpack Compose Android client paired with a secured FastAPI microservice on Render, powered by Groq's llama-3.3-70b for high-speed inference. Parses natural conversation (e.g. "I drank 400ml water") and updates health/productivity metrics in real time via structured JSON output, with token-based bearer authentication securing every endpoint.</div>
         <div class="project-entry__links">
-          <a href="https://github.com/Dineshv0311/taskmind-ai" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://taskmind-ai.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/Dineshv0311/metis-agentic-os" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </li>
+      <li>
+        <div class="project-entry__title">Dev.to Blog Publisher MCP Server</div>
+        <div class="project-entry__stack">Python · FastMCP · Dev.to API · uv · MCP</div>
+        <div class="project-entry__desc">A custom Model Context Protocol server that lets Claude publish markdown blog posts directly to Dev.to — no copy-pasting into the editor. Exposes a single publish_blog_to_devto tool supporting drafts, tags, series, canonical URLs, and cover images, pairing with the official filesystem MCP server so Claude can read, refine, and publish a draft end-to-end in one conversation.</div>
+        <div class="project-entry__links">
+          <a href="https://github.com/Dineshv0311/devto-mcp-server" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </li>
       
@@ -496,16 +502,6 @@
           <div class="pos-card__text">
             <div class="pos-card__title">DevOps Fundamentals (CEDEV2IN)</div>
             <div class="pos-card__sub">IBM — Adroit Technologies · June 24, 2025</div>
-          </div>
-          <span class="pos-card__arrow">›</span>
-        </a>
-      </li>
-
-      <li>
-        <a class="pos-card" href="#" target="_blank" rel="noopener">
-          <div class="pos-card__text">
-            <div class="pos-card__title">AWS Academy Cloud Architecting</div>
-            <div class="pos-card__sub">Amazon Web Services · 2025 · In Progress</div>
           </div>
           <span class="pos-card__arrow">›</span>
         </a>
@@ -596,11 +592,11 @@
     <div class="section-header"><h2>Writing</h2></div>
     <ul class="project-list">
       <li>
-        <div class="project-entry__title">How I built a streaming AI chatbot with Flask &amp; SSE</div>
-        <div class="project-entry__stack">Flask · Gemini API · Server-Sent Events</div>
-        <div class="project-entry__desc">A walkthrough of building CodeMind AI — handling real-time token streaming, managing connection lifecycle, and deploying on Render.</div>
+        <div class="project-entry__title">I Built a Custom MCP Server That Publishes My Blogs for Me: A Debugging Log</div>
+        <div class="project-entry__stack">MCP · Python · FastMCP · Dev.to API</div>
+        <div class="project-entry__desc">A walkthrough of building a custom Dev.to Blog Publisher MCP server — debugging PATH issues, a squatted package name on PyPI, Python version pinning, and wiring it into Claude Desktop to publish blog posts end-to-end.</div>
         <div class="project-entry__links">
-          <a href="https://dev.to/" target="_blank" rel="noopener">Read on Dev.to ↗</a>
+          <a href="https://dev.to/d1n35h_v/i-built-a-custom-mcp-server-that-publishes-my-blogs-for-me-a-debugging-log-2p5j" target="_blank" rel="noopener">Read on Dev.to ↗</a>
         </div>
       </li>
       <li>
@@ -613,7 +609,7 @@
       </li>
     </ul>
     <p style="font-size:0.78rem;color:var(--muted);margin-top:1rem;">
-      More on <a href="https://dev.to/" target="_blank" rel="noopener" style="color:var(--text);text-decoration:underline;">Dev.to</a>
+      More on <a href="https://dev.to/d1n35h_v" target="_blank" rel="noopener" style="color:var(--text);text-decoration:underline;">Dev.to</a>
       &nbsp;/&nbsp;
       <a href="https://medium.com/" target="_blank" rel="noopener" style="color:var(--text);text-decoration:underline;">Medium</a>
     </p>
@@ -742,4 +738,3 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
  
 </body>
 </html>
- 
